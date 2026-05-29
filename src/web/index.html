@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HL7/FHIR Mock 数据生成器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏥 HL7/FHIR Mock 数据生成器</h1>
+            <p class="subtitle">医院接口测试数据自动生成工具</p>
+        </header>
+
+        <main>
+            <section class="config-section">
+                <h2>⚙️ 生成配置</h2>
+
+                <div class="form-group">
+                    <label for="schemaType">消息标准</label>
+                    <select id="schemaType">
+                        <option value="hl7">HL7 v2.x</option>
+                        <option value="fhir">FHIR R4</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="schemaFile">Schema 文件</label>
+                    <select id="schemaFile">
+                        <option value="">-- 选择 Schema --</option>
+                        <option value="msh.json">MSH 段定义</option>
+                        <option value="pid.json">PID 段定义</option>
+                        <option value="obx.json">OBX 段定义</option>
+                        <option value="patient_fhir.json">FHIR Patient</option>
+                        <option value="observation_fhir.json">FHIR Observation</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="count">生成数量</label>
+                    <input type="number" id="count" value="10" min="1" max="1000">
+                </div>
+
+                <div class="form-group">
+                    <label for="boundaryRatio">边界案例比例 (0.0 - 1.0)</label>
+                    <input type="number" id="boundaryRatio" value="0.0" min="0" max="1" step="0.05">
+                    <small>设为 0.1 表示 10% 的消息为边界案例</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="outputFormat">输出格式</label>
+                    <select id="outputFormat">
+                        <option value="json">JSON</option>
+                        <option value="txt">Plain Text (.hl7)</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button id="generateBtn" class="btn btn-primary">🚀 生成 Mock 数据</button>
+                    <button id="clearBtn" class="btn btn-secondary">🗑️ 清除结果</button>
+                </div>
+            </section>
+
+            <section class="status-section">
+                <div id="statusMessage" class="status-message hidden"></div>
+            </section>
+
+            <section class="result-section">
+                <h2>📋 生成结果</h2>
+                <div id="resultContainer" class="result-container">
+                    <p class="placeholder">点击「生成 Mock 数据」按钮开始生成...</p>
+                </div>
+                <div class="download-group hidden" id="downloadGroup">
+                    <button id="downloadBtn" class="btn btn-success">📥 下载结果文件</button>
+                    <button id="copyBtn" class="btn btn-secondary">📋 复制到剪贴板</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>技术栈：Python + TypeScript/Node.js | 用于医院信息系统接口 QA 测试</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

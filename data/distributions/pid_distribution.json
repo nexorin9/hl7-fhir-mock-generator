@@ -1,0 +1,56 @@
+{
+  "segment": "PID",
+  "distributions": {
+    "1": {"type": "sequence", "start": 1},
+    "3": {
+      "type": "categorical",
+      "values": [
+        {"value": "PID12345678", "weight": 0.3},
+        {"value": "PID87654321", "weight": 0.25},
+        {"value": "PID11223344", "weight": 0.25},
+        {"value": "PID55667788", "weight": 0.2}
+      ]
+    },
+    "5": {
+      "type": "name",
+      "locale": "zh_CN",
+      "patterns": ["family_first", "given_count"]
+    },
+    "7": {
+      "type": "datetime",
+      "format": "YYYYMMDD",
+      "range": {
+        "start": "19500101",
+        "end": "20101231"
+      },
+      "distribution": "normal",
+      "peak_ages": [35, 55]
+    },
+    "8": {
+      "type": "categorical",
+      "values": [
+        {"value": "M", "weight": 0.52},
+        {"value": "F", "weight": 0.46},
+        {"value": "O", "weight": 0.02}
+      ]
+    },
+    "11": {
+      "type": "address",
+      "locale": "zh_CN",
+      "patterns": ["province", "city", "district"]
+    },
+    "13": {
+      "type": "phone",
+      "locale": "zh_CN",
+      "patterns": ["mobile", "landline"]
+    },
+    "18": {
+      "type": "categorical",
+      "values": [
+        {"value": "ACC123456789", "weight": 0.4},
+        {"value": "ACC987654321", "weight": 0.3},
+        {"value": "ACC112233445", "weight": 0.3}
+      ]
+    }
+  }
+}

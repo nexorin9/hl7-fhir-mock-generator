@@ -1,0 +1,26 @@
+{
+  "name": "hl7-fhir-mock-generator",
+  "version": "1.0.0",
+  "description": "Mock data generator for HL7 v2.x and FHIR interfaces",
+  "main": "dist/index.js",
+  "bin": {
+    "hl7mock": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

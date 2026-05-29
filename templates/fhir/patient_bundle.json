@@ -1,0 +1,74 @@
+{
+  "name": "PatientBundle",
+  "description": "FHIR Patient Bundle Template with related resources",
+  "resource_type": "Bundle",
+  "type": "collection",
+  "entries": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "{{patient_id}}",
+        "identifier": [
+          {
+            "use": "usual",
+            "value": "{{patient_id}}"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "{{family_name}}",
+            "given": ["{{given_name}}"]
+          }
+        ],
+        "gender": "{{gender}}",
+        "birthDate": "{{birth_date}}"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "{{encounter_id}}",
+        "status": "{{encounter_status}}",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "{{encounter_class}}"
+        },
+        "subject": {
+          "reference": "Patient/{{patient_id}}"
+        },
+        "period": {
+          "start": "{{encounter_start}}"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "{{observation_id}}",
+        "status": "{{observation_status}}",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "{{loinc_code}}",
+              "display": "{{loinc_display}}"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/{{patient_id}}"
+        },
+        "encounter": {
+          "reference": "Encounter/{{encounter_id}}"
+        },
+        "effectiveDateTime": "{{observation_datetime}}",
+        "valueQuantity": {
+          "value": {{observation_value}},
+          "unit": "{{observation_unit}}"
+        }
+      }
+    }
+  ]
+}

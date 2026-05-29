@@ -1,0 +1,32 @@
+{
+  "resourceType": "Patient",
+  "name": "Patient",
+  "description": "FHIR R4 Patient Resource",
+  "elements": [
+    {"path": "Patient.id", "name": "id", "data_type": "id", "cardinality_min": 0, "cardinality_max": 1, "required": false, "max_length": 64},
+    {"path": "Patient.meta", "name": "meta", "data_type": "Meta", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.implicitRules", "name": "implicitRules", "data_type": "uri", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.language", "name": "language", "data_type": "code", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.text", "name": "text", "data_type": "Narrative", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.contained", "name": "contained", "data_type": "Resource", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.extension", "name": "extension", "data_type": "Extension", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.modifierExtension", "name": "modifierExtension", "data_type": "Extension", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.identifier", "name": "identifier", "data_type": "Identifier", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.active", "name": "active", "data_type": "boolean", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.name", "name": "name", "data_type": "HumanName", "cardinality_min": 0, "cardinality_max": -1, "required": true},
+    {"path": "Patient.telecom", "name": "telecom", "data_type": "ContactPoint", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.gender", "name": "gender", "data_type": "code", "cardinality_min": 0, "cardinality_max": 1, "required": false, "enum_values": ["male", "female", "other", "unknown"]},
+    {"path": "Patient.birthDate", "name": "birthDate", "data_type": "date", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.deceasedBoolean", "name": "deceasedBoolean", "data_type": "boolean", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.deceasedDateTime", "name": "deceasedDateTime", "data_type": "dateTime", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.address", "name": "address", "data_type": "Address", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.maritalStatus", "name": "maritalStatus", "data_type": "CodeableConcept", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.multipleBirthBoolean", "name": "multipleBirthBoolean", "data_type": "boolean", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.multipleBirthInteger", "name": "multipleBirthInteger", "data_type": "integer", "cardinality_min": 0, "cardinality_max": 1, "required": false},
+    {"path": "Patient.photo", "name": "photo", "data_type": "Attachment", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.contact", "name": "contact", "data_type": "BackboneElement", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.communication", "name": "communication", "data_type": "BackboneElement", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.generalPractitioner", "name": "generalPractitioner", "data_type": "Reference", "cardinality_min": 0, "cardinality_max": -1, "required": false},
+    {"path": "Patient.managingOrganization", "name": "managingOrganization", "data_type": "Reference", "cardinality_min": 0, "cardinality_max": 1, "required": false}
+  ]
+}

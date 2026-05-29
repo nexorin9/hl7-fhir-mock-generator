@@ -1,0 +1,23 @@
+{
+  "name": "OBX",
+  "description": "Observation/Result segment for HL7 v2.x",
+  "fields": [
+    {"position": 1, "name": "SetIDOBX", "data_type": "SI", "length": 4, "required": false},
+    {"position": 2, "name": "ValueType", "data_type": "ID", "length": 2, "required": false, "enum_values": ["ST", "NM", "AN", "AD", "TF", "CF", "CE", "CP", "DL", "DT", "FT", "TM", "TN", "TT", "SN", "NR", "NM"]},
+    {"position": 3, "name": "ObservationIdentifier", "data_type": "CE", "length": 250, "required": true},
+    {"position": 4, "name": "ObservationSubID", "data_type": "ST", "length": 20, "required": false},
+    {"position": 5, "name": "ObservationValue", "data_type": "ST", "length": 65536, "required": false},
+    {"position": 6, "name": "Units", "data_type": "CE", "length": 250, "required": false},
+    {"position": 7, "name": "ReferenceRange", "data_type": "ST", "length": 250, "required": false},
+    {"position": 8, "name": "AbnormalFlags", "data_type": "ID", "length": 5, "required": false},
+    {"position": 9, "name": "Probability", "data_type": "NM", "length": 5, "required": false},
+    {"position": 10, "name": "NatureOfAbnormalTest", "data_type": "ID", "length": 2, "required": false},
+    {"position": 11, "name": "ObservationResultStatus", "data_type": "ID", "length": 1, "required": true, "enum_values": ["F", "C", "P", "X", "U", "W", "N", "A", "AA", "HH", "<", ">", "D", "I", "O", "R", "S"]},
+    {"position": 12, "name": "EffectiveDateOfReferenceRange", "data_type": "TS", "length": 26, "required": false},
+    {"position": 13, "name": "UserDefinedAccessChecks", "data_type": "ST", "length": 20, "required": false},
+    {"position": 14, "name": "DateTimeOfTheObservation", "data_type": "TS", "length": 26, "required": false},
+    {"position": 15, "name": "ProducerID", "data_type": "CE", "length": 250, "required": false},
+    {"position": 16, "name": "ResponsibleObserver", "data_type": "XCN", "length": 250, "required": false},
+    {"position": 17, "name": "ObservationMethod", "data_type": "CE", "length": 250, "required": false}
+  ]
+}

@@ -1,0 +1,30 @@
+=== 消息 1 ===
+MSH|||^~\&|HIS^Hospital Information System|HOST^Main Hospital|CIS^Clinical Information System|LAB^Laboratory|202605300109SS||ADT^A01|b7514e14-9734-4bf3-9831-6cf02a42c452|P|2.5|
+PID|1||P315979||张^伟^^^||19610728|O|||中山路407^西安^Province^538368^|
+PV1||E|4^8^C^ICU||||^钱医生^7242^002^^Attending||||||||||||V825671|||||||||||||||||||||||||202605080109SS|
+NK1||林^磊^张^^L|Sibling|朝阳路954^成都^Province^961277^CH|1941055975|
+AL1||FA||阿司匹林|N|
+
+=== 消息 2 ===
+MSH|||^~\&|HIS^Hospital Information System|HOST^Main Hospital|CIS^Clinical Information System|LAB^Laboratory|202605300109SS||ADT^A01|2505726b-9848-4e59-9c82-6ce18fd03178|P|2.5|
+PID|1||P961706||孙^敏^^^L||19570505|O|||解放路521^武汉^Province^151604^CH|
+PV1||P|9^49^A^普通病房||||^李医生^8358^003^^Attending||||||||||||V977970|||||||||||||||||||||||||202605020109SS|
+
+=== 消息 3 ===
+MSH|||^~\&|HIS^Hospital Information System|HOST^Main Hospital|CIS^Clinical Information System|LAB^Laboratory|202605300109SS||ADT^A01|6ff270b5-cb93-41e5-8088-c59fd1644007|P|2.5|
+PID|1||P165859||胡^强^^^||19701128|O|||解放路246^广州^^219090^CH|
+PV1||B|10^40^B^ICU||||^周医生^1036^003^^Consulting||||||||||||V567481|||||||||||||||||||||||||202605210109SS|
+NK1||孙^杰^^^|Child|朝阳路597^武汉^^401591^|1855119460|
+
+=== 消息 4 ===
+MSH|||^~\&|HIS^Hospital Information System|HOST^Main Hospital|CIS^Clinical Information System|LAB^Laboratory|202605300109SS||ADT^A01|129b43ed-41b5-46b8-963e-6f90bba88608|P|2.5|
+PID|1||P208109||李^玉^^^||20031214|M|||人民路386^深圳^^151104^CH|
+PV1||R|9^31^B^普通病房||||^周医生^4731^002^^Consulting||||||||||||V973388|||||||||||||||||||||||||202605060109SS|
+AL1||FA||花生|N|
+
+=== 消息 5 ===
+MSH|||^~\&|HIS^Hospital Information System|HOST^Main Hospital|CIS^Clinical Information System|LAB^Laboratory|202605300109SS||ADT^A01|045d7c7b-100f-4e6b-9ba2-d3e4664e1731|P|2.5|
+PID|1||P616207||吴^涛^张^^L||19800225|U|||解放路515^武汉^^679160^CH|
+PV1||O|1^31^A^ICU||||^李医生^9169^003^^Attending||||||||||||V166712|||||||||||||||||||||||||202605230109SS|
+NK1||林^洋^张^^|Spouse|朝阳路158^南京^^773714^CH|1439415586|
+

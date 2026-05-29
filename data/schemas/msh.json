@@ -1,0 +1,18 @@
+{
+  "name": "MSH",
+  "description": "Message Header segment for HL7 v2.x",
+  "fields": [
+    {"position": 1, "name": "FieldSeparator", "data_type": "ST", "length": 1, "required": true},
+    {"position": 2, "name": "EncodingCharacters", "data_type": "ST", "length": 4, "required": true},
+    {"position": 3, "name": "SendingApplication", "data_type": "HD", "length": 250, "required": false},
+    {"position": 4, "name": "SendingFacility", "data_type": "HD", "length": 250, "required": false},
+    {"position": 5, "name": "ReceivingApplication", "data_type": "HD", "length": 250, "required": false},
+    {"position": 6, "name": "ReceivingFacility", "data_type": "HD", "length": 250, "required": false},
+    {"position": 7, "name": "DateTimeOfMessage", "data_type": "TS", "length": 26, "required": false},
+    {"position": 8, "name": "Security", "data_type": "ST", "length": 40, "required": false},
+    {"position": 9, "name": "MessageType", "data_type": "MSG", "length": 250, "required": true},
+    {"position": 10, "name": "MessageControlID", "data_type": "ST", "length": 250, "required": true},
+    {"position": 11, "name": "ProcessingID", "data_type": "PT", "length": 1, "required": true},
+    {"position": 12, "name": "VersionID", "data_type": "VID", "length": 250, "required": true}
+  ]
+}

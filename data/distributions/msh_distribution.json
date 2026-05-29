@@ -1,0 +1,78 @@
+{
+  "segment": "MSH",
+  "distributions": {
+    "1": {"type": "constant", "value": "|"},
+    "2": {"type": "constant", "value": "^~\\&"},
+    "3": {
+      "type": "categorical",
+      "values": [
+        {"value": "HIS", "weight": 0.4},
+        {"value": "CIS", "weight": 0.3},
+        {"value": "LIS", "weight": 0.2},
+        {"value": "PACS", "weight": 0.1}
+      ]
+    },
+    "4": {
+      "type": "categorical",
+      "values": [
+        {"value": "HOST001", "weight": 0.5},
+        {"value": "HOSPITAL", "weight": 0.3},
+        {"value": "MAIN", "weight": 0.2}
+      ]
+    },
+    "5": {
+      "type": "categorical",
+      "values": [
+        {"value": "LIS", "weight": 0.5},
+        {"value": "RIS", "weight": 0.3},
+        {"value": "CIS", "weight": 0.2}
+      ]
+    },
+    "6": {
+      "type": "categorical",
+      "values": [
+        {"value": "LAB", "weight": 0.6},
+        {"value": "RAD", "weight": 0.3},
+        {"value": "CLINIC", "weight": 0.1}
+      ]
+    },
+    "7": {
+      "type": "datetime",
+      "format": "YYYYMMDDHHMMSS",
+      "range": {
+        "start": "20240101000000",
+        "end": "20251231235959"
+      },
+      "patterns": ["morning", "afternoon", "evening"]
+    },
+    "9": {
+      "type": "categorical",
+      "values": [
+        {"value": "ORU^R01", "weight": 0.4},
+        {"value": "ADT^A01", "weight": 0.3},
+        {"value": "ORM^O01", "weight": 0.2},
+        {"value": "REF^R12", "weight": 0.1}
+      ]
+    },
+    "10": {
+      "type": "pattern",
+      "pattern": "MSG[0-9]{6}"
+    },
+    "11": {
+      "type": "categorical",
+      "values": [
+        {"value": "D", "weight": 0.6},
+        {"value": "P", "weight": 0.3},
+        {"value": "T", "weight": 0.1}
+      ]
+    },
+    "12": {
+      "type": "categorical",
+      "values": [
+        {"value": "2.5", "weight": 0.5},
+        {"value": "2.3", "weight": 0.3},
+        {"value": "2.4", "weight": 0.2}
+      ]
+    }
+  }
+}

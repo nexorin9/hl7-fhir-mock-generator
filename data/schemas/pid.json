@@ -1,0 +1,26 @@
+{
+  "name": "PID",
+  "description": "Patient Identification segment for HL7 v2.x",
+  "fields": [
+    {"position": 1, "name": "SetIDPID", "data_type": "SI", "length": 4, "required": false},
+    {"position": 2, "name": "PatientID", "data_type": "CX", "length": 250, "required": false},
+    {"position": 3, "name": "PatientIdentifierList", "data_type": "CX", "length": 250, "required": true, "cardinality_max": -1},
+    {"position": 4, "name": "AlternatePatientID", "data_type": "CX", "length": 250, "required": false, "cardinality_max": -1},
+    {"position": 5, "name": "PatientName", "data_type": "XPN", "length": 250, "required": true, "cardinality_max": -1},
+    {"position": 6, "name": "MotherSMaidenName", "data_type": "XPN", "length": 250, "required": false},
+    {"position": 7, "name": "DateOfBirth", "data_type": "TS", "length": 26, "required": false},
+    {"position": 8, "name": "AdministrativeSex", "data_type": "ID", "length": 1, "required": false, "enum_values": ["M", "F", "O", "U", "A", "N"]},
+    {"position": 9, "name": "PatientAlias", "data_type": "XPN", "length": 250, "required": false},
+    {"position": 10, "name": "Race", "data_type": "CE", "length": 250, "required": false},
+    {"position": 11, "name": "PatientAddress", "data_type": "XAD", "length": 250, "required": false, "cardinality_max": -1},
+    {"position": 12, "name": "CountyCode", "data_type": "ID", "length": 4, "required": false},
+    {"position": 13, "name": "PhoneNumberHome", "data_type": "XTN", "length": 250, "required": false, "cardinality_max": -1},
+    {"position": 14, "name": "PhoneNumberBusiness", "data_type": "XTN", "length": 250, "required": false, "cardinality_max": -1},
+    {"position": 15, "name": "PrimaryLanguage", "data_type": "CE", "length": 250, "required": false},
+    {"position": 16, "name": "MaritalStatus", "data_type": "CE", "length": 250, "required": false},
+    {"position": 17, "name": "Religion", "data_type": "CE", "length": 250, "required": false},
+    {"position": 18, "name": "PatientAccountNumber", "data_type": "CX", "length": 250, "required": false},
+    {"position": 19, "name": "SSNNumber", "data_type": "ST", "length": 16, "required": false},
+    {"position": 20, "name": "DriverLicenseNumber", "data_type": "DLN", "length": 250, "required": false}
+  ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生成结果 - HL7/FHIR Mock 数据生成器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 生成结果</h1>
+        </header>
+
+        <main>
+            <section class="result-section">
+                <div class="result-header">
+                    <span id="resultCount">0 条消息</span>
+                    <span id="resultType">HL7 v2.x</span>
+                </div>
+
+                <div id="resultContainer" class="result-container result-container-full">
+                    <!-- Results loaded dynamically -->
+                </div>
+
+                <div class="button-group">
+                    <a href="index.html" class="btn btn-secondary">← 返回配置</a>
+                    <button id="downloadBtn" class="btn btn-success">📥 下载全部</button>
+                    <button id="copyAllBtn" class="btn btn-secondary">📋 复制全部</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/result.js"></script>
+</body>
+</html>
